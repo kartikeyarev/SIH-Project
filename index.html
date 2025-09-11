@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sikkim Sanctuaries</title>
+  <style>
+    /* Reset and smooth scroll */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Georgia', serif;
+      color: #222;
+      background: #fdfdf9;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .btn {
+      background: #c58f17;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #a97512;
+    }
+    .admin-link {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    /* Hero */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1604335399105-2f8917ac12a3?auto=format&fit=crop&w=1950&q=80') no-repeat center/cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #111;
+      padding: 0 1rem;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 2rem;
+    }
+    .hero .btn {
+      font-size: 1rem;
+      padding: 0.7rem 1.5rem;
+    }
+
+    /* Features */
+    .features {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .features h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+    }
+    .card p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #f3f3e8;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">🍂 Sikkim Sanctuaries</div>
+    <div class="nav-right">
+      <a href="#features" class="btn">Explore Now →</a>
+      <a href="#" class="admin-link">Admin</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Discover the Soul of Sikkim</h1>
+    <p>Embark on a digital pilgrimage to the sacred monasteries of the Himalayas. Experience ancient wisdom and breathtaking beauty.</p>
+    <a href="#features" class="btn">Begin Your Journey →</a>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <h2>A Digital Heritage Platform</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Virtual Tours</h3>
+        <p>Interactive 360° panoramic views of monastery interiors and exteriors to offer a remote exploration experience.</p>
+      </div>
+      <div class="card">
+        <h3>Digital Archives</h3>
+        <p>Explore scanned manuscripts, murals, and historical documents with AI-powered search and categorization.</p>
+      </div>
+      <div class="card">
+        <h3>Cultural Calendar</h3>
+        <p>Stay updated on events, festivals, and sacred rituals with our comprehensive cultural calendar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Sikkim Sanctuaries. All rights reserved.
+  </footer>
+</body>
+</html>
