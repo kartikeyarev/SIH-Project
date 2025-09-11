@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sikkim Sanctuaries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">🍂 Sikkim Sanctuaries</div>
+    <div class="nav-right">
+      <a href="#features" class="btn">Explore Now →</a>
+      <a href="#" class="admin-link">Admin</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Discover the Soul of Sikkim</h1>
+    <p>Embark on a digital pilgrimage to the sacred monasteries of the Himalayas. Experience ancient wisdom and breathtaking beauty.</p>
+    <a href="#features" class="btn">Begin Your Journey →</a>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <h2>A Digital Heritage Platform</h2>
+    <div class="cards">
+      <div class="card fade-in">
+        <h3>Virtual Tours</h3>
+        <p>Interactive 360° panoramic views of monastery interiors and exteriors to offer a remote exploration experience.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Digital Archives</h3>
+        <p>Explore scanned manuscripts, murals, and historical documents with AI-powered search and categorization.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Cultural Calendar</h3>
+        <p>Stay updated on events, festivals, and sacred rituals with our comprehensive cultural calendar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Sikkim Sanctuaries. All rights reserved.
+  </footer>
+
+  <!-- Script for fade-in on scroll -->
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = {
+      threshold: 0.2,
+      rootMargin: "0px 0px -50px 0px"
+    };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+  </script>
+</body>
+</html>
